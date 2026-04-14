@@ -156,10 +156,10 @@
       </nav>
     </header>
     
-    <main class="flex items-start justify-between">
+    <main class="flex items-start justify-between w-full">
       <!-- sidebar -->
-       <aside>
-        <ul class="">
+       <aside class="w-48 h-screen">
+        <ul class="flex flex-col gap-4 p-4">
           <li class=" active">Dashboard</li>
           <li class="">Books</li>
           <li class="">Members</li>
@@ -172,12 +172,12 @@
        </aside>
 
       <!-- main content -->
-       <section>
-        <div>
-          <h2>All Books</h2>
-          <p>show all</p>
+       <section class="bg-red-100 rounded-md container mx-auto px-4 flex-1 h-screen py-10">
+        <div class="flex items-center justify-between">
+          <h2 class="font-semibold text-lg ">All Books</h2>
+          <a href="/#" class="hover:text-blue-600 hover:underline">show all</a>
         </div>
-        <div>
+        <div id="bookContainer">
           Books
         </div>
        </section>
